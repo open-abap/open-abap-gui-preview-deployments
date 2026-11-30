@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T10:34:46.000Z",
+  "generatedAt": "2026-11-30T11:25:46.000Z",
   "compared": 243,
-  "differences": 1,
+  "differences": 6,
   "contentRegion": null,
   "masks": {
     "version": 1,
@@ -10,8 +10,8 @@
   },
   "added": 0,
   "removed": 0,
-  "changed": 1,
-  "unchanged": 242,
+  "changed": 6,
+  "unchanged": 237,
   "comparisons": [
     {
       "name": "se01.png",
@@ -1159,8 +1159,8 @@
     },
     {
       "name": "zgg_ex_027.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 699811,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1423,8 +1423,8 @@
     },
     {
       "name": "zgg_ex_039.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1286889,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1445,8 +1445,8 @@
     },
     {
       "name": "zgg_ex_040.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1286882,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1467,8 +1467,8 @@
     },
     {
       "name": "zgg_ex_041.png",
-      "status": "changed",
-      "changedPixels": 674933,
+      "status": "unchanged",
+      "changedPixels": 0,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1489,8 +1489,8 @@
     },
     {
       "name": "zgg_ex_042.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 697411,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1599,8 +1599,8 @@
     },
     {
       "name": "zgg_ex_047.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 698332,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4591,8 +4591,8 @@
     },
     {
       "name": "zgg_ex_184.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 698888,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
