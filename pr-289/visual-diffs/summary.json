@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T20:58:26.000Z",
-  "compared": 245,
-  "differences": 1,
+  "generatedAt": "2026-12-06T21:11:47.000Z",
+  "compared": 246,
+  "differences": 3,
   "contentRegion": null,
   "masks": {
     "version": 1,
     "policy": "Only documented volatile regions may be masked; the report work area, controls, labels, row data, state, focus, and geometry are never maskable.",
     "regions": []
   },
-  "added": 0,
+  "added": 1,
   "removed": 0,
-  "changed": 1,
-  "unchanged": 244,
+  "changed": 2,
+  "unchanged": 243,
   "comparisons": [
     {
       "name": "se01.png",
@@ -1291,8 +1291,8 @@
     },
     {
       "name": "zgg_ex_033.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 14,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -5306,6 +5306,25 @@
         "width": 1440,
         "height": 900
       },
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_217.png",
+      "status": "added",
+      "changedPixels": 390534,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
       "currentDimensions": {
         "width": 1440,
         "height": 900
