@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T15:53:02.000Z",
+  "generatedAt": "2026-12-08T08:03:18.000Z",
   "compared": 246,
-  "differences": 0,
+  "differences": 1,
   "contentRegion": null,
   "masks": {
     "version": 1,
@@ -10,8 +10,8 @@
   },
   "added": 0,
   "removed": 0,
-  "changed": 0,
-  "unchanged": 246,
+  "changed": 1,
+  "unchanged": 245,
   "comparisons": [
     {
       "name": "se01.png",
@@ -4239,8 +4239,8 @@
     },
     {
       "name": "zgg_ex_168.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 63,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
