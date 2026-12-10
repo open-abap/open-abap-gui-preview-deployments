@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:42:25.000Z",
+  "generatedAt": "2026-12-10T09:33:38.000Z",
   "compared": 246,
   "differences": 1,
   "contentRegion": null,
@@ -4240,7 +4240,7 @@
     {
       "name": "zgg_ex_168.png",
       "status": "changed",
-      "changedPixels": 49,
+      "changedPixels": 106,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
