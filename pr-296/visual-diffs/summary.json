@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:35:50.000Z",
+  "generatedAt": "2026-12-11T19:25:10.000Z",
   "compared": 246,
   "differences": 2,
   "contentRegion": null,
@@ -38,7 +38,7 @@
     {
       "name": "se09.png",
       "status": "changed",
-      "changedPixels": 426,
+      "changedPixels": 855,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
