@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T17:42:28.000Z",
+  "generatedAt": "2026-12-11T18:35:50.000Z",
   "compared": 246,
-  "differences": 1,
+  "differences": 2,
   "contentRegion": null,
   "masks": {
     "version": 1,
@@ -10,8 +10,8 @@
   },
   "added": 0,
   "removed": 0,
-  "changed": 1,
-  "unchanged": 245,
+  "changed": 2,
+  "unchanged": 244,
   "comparisons": [
     {
       "name": "se01.png",
@@ -37,8 +37,8 @@
     },
     {
       "name": "se09.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 426,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
