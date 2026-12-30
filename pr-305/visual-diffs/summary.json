@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T20:51:26.000Z",
-  "compared": 246,
-  "differences": 1,
+  "generatedAt": "2026-12-30T12:09:44.000Z",
+  "compared": 311,
+  "differences": 147,
   "contentRegion": null,
   "masks": {
     "version": 1,
     "policy": "Only documented volatile regions may be masked; the report work area, controls, labels, row data, state, focus, and geometry are never maskable.",
     "regions": []
   },
-  "added": 0,
+  "added": 65,
   "removed": 0,
-  "changed": 1,
-  "unchanged": 245,
+  "changed": 82,
+  "unchanged": 164,
   "comparisons": [
     {
       "name": "se01.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 6109,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -37,8 +37,8 @@
     },
     {
       "name": "se09.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 6584,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -59,8 +59,8 @@
     },
     {
       "name": "se11.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 30160,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -81,8 +81,8 @@
     },
     {
       "name": "se16.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 6383,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -103,8 +103,8 @@
     },
     {
       "name": "se38.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 4129,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -213,8 +213,8 @@
     },
     {
       "name": "zexample_dialog.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1027,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -455,8 +455,8 @@
     },
     {
       "name": "zexample_okcode.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 448,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -697,8 +697,8 @@
     },
     {
       "name": "zgg_ex_006.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1157,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1797,8 +1797,8 @@
     },
     {
       "name": "zgg_ex_056.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 4129,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1841,8 +1841,8 @@
     },
     {
       "name": "zgg_ex_058.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 948,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -1973,8 +1973,8 @@
     },
     {
       "name": "zgg_ex_064.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 294,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2479,8 +2479,8 @@
     },
     {
       "name": "zgg_ex_088.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 732,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2699,8 +2699,8 @@
     },
     {
       "name": "zgg_ex_098.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 178,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2721,8 +2721,8 @@
     },
     {
       "name": "zgg_ex_099.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1638,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2743,8 +2743,8 @@
     },
     {
       "name": "zgg_ex_100.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 2496,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2765,8 +2765,8 @@
     },
     {
       "name": "zgg_ex_101.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1315,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2787,8 +2787,8 @@
     },
     {
       "name": "zgg_ex_102.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 214,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2809,8 +2809,8 @@
     },
     {
       "name": "zgg_ex_103.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 261,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2831,8 +2831,8 @@
     },
     {
       "name": "zgg_ex_104.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1239,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2875,8 +2875,8 @@
     },
     {
       "name": "zgg_ex_106.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 3515,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2897,8 +2897,8 @@
     },
     {
       "name": "zgg_ex_107.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 424,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2919,8 +2919,8 @@
     },
     {
       "name": "zgg_ex_108.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 2734,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2941,8 +2941,8 @@
     },
     {
       "name": "zgg_ex_109.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1292,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2963,8 +2963,8 @@
     },
     {
       "name": "zgg_ex_110.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1310,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -2985,8 +2985,8 @@
     },
     {
       "name": "zgg_ex_111.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1519,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3029,8 +3029,8 @@
     },
     {
       "name": "zgg_ex_113.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1291,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3051,8 +3051,8 @@
     },
     {
       "name": "zgg_ex_114.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1057,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3073,8 +3073,8 @@
     },
     {
       "name": "zgg_ex_115.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 195,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3095,8 +3095,8 @@
     },
     {
       "name": "zgg_ex_116.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 214,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3117,8 +3117,8 @@
     },
     {
       "name": "zgg_ex_117.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 52563,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3139,8 +3139,8 @@
     },
     {
       "name": "zgg_ex_118.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 286415,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3161,8 +3161,8 @@
     },
     {
       "name": "zgg_ex_119.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 571016,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3183,8 +3183,8 @@
     },
     {
       "name": "zgg_ex_120.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 142333,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3205,8 +3205,8 @@
     },
     {
       "name": "zgg_ex_121.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 10482,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3227,8 +3227,8 @@
     },
     {
       "name": "zgg_ex_122.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 56965,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3249,8 +3249,8 @@
     },
     {
       "name": "zgg_ex_123.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 50490,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3271,8 +3271,8 @@
     },
     {
       "name": "zgg_ex_124.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 83384,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3293,8 +3293,8 @@
     },
     {
       "name": "zgg_ex_125.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 13590,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3315,8 +3315,8 @@
     },
     {
       "name": "zgg_ex_126.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 63580,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3337,8 +3337,8 @@
     },
     {
       "name": "zgg_ex_127.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1598,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3359,8 +3359,8 @@
     },
     {
       "name": "zgg_ex_128.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 5347,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3381,8 +3381,8 @@
     },
     {
       "name": "zgg_ex_129.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 251446,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3403,8 +3403,8 @@
     },
     {
       "name": "zgg_ex_130.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 122112,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3425,8 +3425,8 @@
     },
     {
       "name": "zgg_ex_131.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 232647,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3447,8 +3447,8 @@
     },
     {
       "name": "zgg_ex_132.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 56380,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3469,8 +3469,8 @@
     },
     {
       "name": "zgg_ex_133.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 50269,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3491,8 +3491,8 @@
     },
     {
       "name": "zgg_ex_134.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 269540,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3513,8 +3513,8 @@
     },
     {
       "name": "zgg_ex_135.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 791284,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3535,8 +3535,8 @@
     },
     {
       "name": "zgg_ex_136.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 802477,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3557,8 +3557,8 @@
     },
     {
       "name": "zgg_ex_137.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 798797,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3579,8 +3579,8 @@
     },
     {
       "name": "zgg_ex_138.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 754411,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3601,8 +3601,8 @@
     },
     {
       "name": "zgg_ex_139.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 875222,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3623,8 +3623,8 @@
     },
     {
       "name": "zgg_ex_140.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 480966,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3645,8 +3645,8 @@
     },
     {
       "name": "zgg_ex_141.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 44450,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3667,8 +3667,8 @@
     },
     {
       "name": "zgg_ex_142.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 552268,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3689,8 +3689,8 @@
     },
     {
       "name": "zgg_ex_143.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 848944,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3711,8 +3711,8 @@
     },
     {
       "name": "zgg_ex_144.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1008059,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3733,8 +3733,8 @@
     },
     {
       "name": "zgg_ex_145.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1020274,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3755,8 +3755,8 @@
     },
     {
       "name": "zgg_ex_146.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1038622,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3777,8 +3777,8 @@
     },
     {
       "name": "zgg_ex_147.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 834237,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3799,8 +3799,8 @@
     },
     {
       "name": "zgg_ex_148.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 55888,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3821,8 +3821,8 @@
     },
     {
       "name": "zgg_ex_149.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 9868,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3865,8 +3865,8 @@
     },
     {
       "name": "zgg_ex_151.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 5352,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3887,8 +3887,8 @@
     },
     {
       "name": "zgg_ex_152.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1953,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3909,8 +3909,8 @@
     },
     {
       "name": "zgg_ex_153.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 521394,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3931,8 +3931,8 @@
     },
     {
       "name": "zgg_ex_154.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 3212,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3953,8 +3953,8 @@
     },
     {
       "name": "zgg_ex_155.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1410,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3975,8 +3975,8 @@
     },
     {
       "name": "zgg_ex_156.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1444,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -3997,8 +3997,8 @@
     },
     {
       "name": "zgg_ex_157.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 861088,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4019,8 +4019,8 @@
     },
     {
       "name": "zgg_ex_158.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 997209,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4041,8 +4041,8 @@
     },
     {
       "name": "zgg_ex_159.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 27954,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4107,8 +4107,8 @@
     },
     {
       "name": "zgg_ex_162.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 920962,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4129,8 +4129,8 @@
     },
     {
       "name": "zgg_ex_163.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 118633,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4240,7 +4240,7 @@
     {
       "name": "zgg_ex_168.png",
       "status": "changed",
-      "changedPixels": 62,
+      "changedPixels": 99,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4613,8 +4613,8 @@
     },
     {
       "name": "zgg_ex_185.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 635,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4657,8 +4657,8 @@
     },
     {
       "name": "zgg_ex_187.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1790,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4745,8 +4745,8 @@
     },
     {
       "name": "zgg_ex_191.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 642,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4767,8 +4767,8 @@
     },
     {
       "name": "zgg_ex_192.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 11196,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -5207,8 +5207,8 @@
     },
     {
       "name": "zgg_ex_212.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1638,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -5273,8 +5273,8 @@
     },
     {
       "name": "zgg_ex_215.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 945418,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -5338,6 +5338,1241 @@
       "masks": []
     },
     {
+      "name": "zgg_ex_218.png",
+      "status": "added",
+      "changedPixels": 473964,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_219.png",
+      "status": "added",
+      "changedPixels": 494224,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_220.png",
+      "status": "added",
+      "changedPixels": 229181,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_221.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_222.png",
+      "status": "added",
+      "changedPixels": 1228402,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_223.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_224.png",
+      "status": "added",
+      "changedPixels": 529433,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_225.png",
+      "status": "added",
+      "changedPixels": 440684,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_226.png",
+      "status": "added",
+      "changedPixels": 488312,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_227.png",
+      "status": "added",
+      "changedPixels": 1109210,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_228.png",
+      "status": "added",
+      "changedPixels": 1186268,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_229.png",
+      "status": "added",
+      "changedPixels": 1192649,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_230.png",
+      "status": "added",
+      "changedPixels": 1186987,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_231.png",
+      "status": "added",
+      "changedPixels": 1192173,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_232.png",
+      "status": "added",
+      "changedPixels": 1185192,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_233.png",
+      "status": "added",
+      "changedPixels": 383976,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_234.png",
+      "status": "added",
+      "changedPixels": 802130,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_235.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_236.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_237.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_238.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_239.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_240.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_241.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_242.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_243.png",
+      "status": "added",
+      "changedPixels": 514226,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_244.png",
+      "status": "added",
+      "changedPixels": 506774,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_245.png",
+      "status": "added",
+      "changedPixels": 474029,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_246.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_247.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_248.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_249.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_250.png",
+      "status": "added",
+      "changedPixels": 247863,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_251.png",
+      "status": "added",
+      "changedPixels": 250292,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_252.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_253.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_254.png",
+      "status": "added",
+      "changedPixels": 1244043,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_255.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_256.png",
+      "status": "added",
+      "changedPixels": 443612,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_257.png",
+      "status": "added",
+      "changedPixels": 1236487,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_258.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_259.png",
+      "status": "added",
+      "changedPixels": 1091695,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_260.png",
+      "status": "added",
+      "changedPixels": 291122,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_261.png",
+      "status": "added",
+      "changedPixels": 1243355,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_262.png",
+      "status": "added",
+      "changedPixels": 247149,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_263.png",
+      "status": "added",
+      "changedPixels": 248669,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_264.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_265.png",
+      "status": "added",
+      "changedPixels": 248600,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_266.png",
+      "status": "added",
+      "changedPixels": 1245611,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_267.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_268.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_269.png",
+      "status": "added",
+      "changedPixels": 569593,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_270.png",
+      "status": "added",
+      "changedPixels": 1036654,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_271.png",
+      "status": "added",
+      "changedPixels": 427888,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_272.png",
+      "status": "added",
+      "changedPixels": 434057,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_273.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_274.png",
+      "status": "added",
+      "changedPixels": 1245370,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_275.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_276.png",
+      "status": "added",
+      "changedPixels": 1245392,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_277.png",
+      "status": "added",
+      "changedPixels": 249160,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_278.png",
+      "status": "added",
+      "changedPixels": 248491,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_279.png",
+      "status": "added",
+      "changedPixels": 1245390,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_280.png",
+      "status": "added",
+      "changedPixels": 202768,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_281.png",
+      "status": "added",
+      "changedPixels": 255533,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
+      "name": "zgg_ex_282.png",
+      "status": "added",
+      "changedPixels": 204098,
+      "totalPixels": 1296000,
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "baselineDimensions": null,
+      "currentDimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "contentRegion": null,
+      "baselineRegion": null,
+      "currentRegion": null,
+      "masks": []
+    },
+    {
       "name": "zgg_int_dynpro.png",
       "status": "unchanged",
       "changedPixels": 0,
@@ -5383,8 +6618,8 @@
     },
     {
       "name": "zgg_int_wide_form.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 1233,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -5405,8 +6640,8 @@
     },
     {
       "name": "zgg_int_wide.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 941497,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
