@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T21:21:57.000Z",
+  "generatedAt": "2026-12-31T07:49:25.000Z",
   "compared": 311,
-  "differences": 0,
+  "differences": 5,
   "contentRegion": null,
   "masks": {
     "version": 1,
@@ -10,8 +10,8 @@
   },
   "added": 0,
   "removed": 0,
-  "changed": 0,
-  "unchanged": 311,
+  "changed": 5,
+  "unchanged": 306,
   "comparisons": [
     {
       "name": "se01.png",
@@ -3315,8 +3315,8 @@
     },
     {
       "name": "zgg_ex_126.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 400,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4041,8 +4041,8 @@
     },
     {
       "name": "zgg_ex_159.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 400,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -4239,8 +4239,8 @@
     },
     {
       "name": "zgg_ex_168.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 62,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -5889,8 +5889,8 @@
     },
     {
       "name": "zgg_ex_243.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 2521,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
@@ -6571,8 +6571,8 @@
     },
     {
       "name": "zgg_ex_274.png",
-      "status": "unchanged",
-      "changedPixels": 0,
+      "status": "changed",
+      "changedPixels": 2302,
       "totalPixels": 1296000,
       "dimensions": {
         "width": 1440,
